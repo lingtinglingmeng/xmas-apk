@@ -1,9 +1,0 @@
-NAME = "某某"      # 改成名字
-BIRTHDAY_MONTH = 12
-BIRTHDAY_DAY = 25
-sudo apt update
-sudo apt install -y python3-pip git openjdk-17-jdk \
-    autoconf libtool pkg-config zlib1g-dev
-pip install buildozer cython==0.29.33
-buildozer -v android debug      # 首次会下载 SDK/NDK，较慢
-# 产物在 bin/*.apk
